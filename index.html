@@ -1,0 +1,1347 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>武松金莲揉馒头_传统面点手艺视频_民间美食创作者平台</title>
+<meta name="description" content="武松金莲揉馒头官方网站，深耕传统面点与民间美食视频的原创内容平台，汇聚创作者与企业匠心，提供高清专业的面点教程、人物故事与社区互动。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b4552d'/%3E%3Cpath d='M14 34c0-9 8-16 18-16s18 7 18 16c0 5-4 8-8 8H22c-4 0-8-3-8-8z' fill='%23f7e8cf'/%3E%3Cpath d='M24 26c2-3 5-5 8-5s6 2 8 5' stroke='%23b4552d' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --clay:#b4552d;
+  --clay-deep:#8a3a1a;
+  --amber:#e0a458;
+  --cream:#fbf5ea;
+  --cream-2:#f4e9d5;
+  --ink:#33261c;
+  --ink-soft:#6b5747;
+  --line:#e4d5bd;
+  --green:#6f7f52;
+  --radius:14px;
+  --header-h:104px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:.01em}
+p{margin:0}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.section{padding:64px 0}
+.section-alt{background:var(--cream-2)}
+.eyebrow{
+  display:inline-block;font-size:13px;letter-spacing:.22em;color:var(--clay);
+  font-weight:700;margin-bottom:10px;text-transform:uppercase;
+}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:14px}
+h2 .accent{color:var(--clay)}
+.lead{color:var(--ink-soft);font-size:16px;max-width:70ch}
+.h3-grid h3,.card h3,.author h3,.faq h3{font-size:19px;margin-bottom:8px}
+
+/* ---------- sticky top: notice + header ---------- */
+.topbar{position:sticky;top:0;z-index:60;background:var(--cream);box-shadow:0 1px 0 var(--line)}
+.notice{
+  background:linear-gradient(90deg,var(--clay-deep),var(--clay) 55%,var(--amber));
+  color:#fff8ec;font-size:13.5px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:9px 0;flex-wrap:wrap}
+.notice .tag{
+  background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:1px 10px;font-size:12px;letter-spacing:.08em;white-space:nowrap;
+}
+.notice .roll{flex:1;min-width:200px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap;font-weight:700}
+.site-header{background:rgba(251,245,234,.96);backdrop-filter:blur(8px)}
+.header-inner{display:flex;align-items:center;gap:20px;height:70px}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand .mark{
+  width:42px;height:42px;border-radius:12px;background:var(--clay);
+  display:grid;place-items:center;color:#fff7ea;font-weight:900;font-size:17px;letter-spacing:-.5px;
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.15);
+}
+.brand b{font-size:18px;display:block;letter-spacing:.02em}
+.brand small{color:var(--ink-soft);font-size:11.5px;letter-spacing:.16em}
+nav.main{margin-left:auto;display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+nav.main a{
+  padding:7px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);font-weight:600;
+  transition:.2s;
+}
+nav.main a:hover{background:var(--cream-2);color:var(--clay-deep)}
+.header-tools{display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:4px 6px 4px 14px;transition:.2s;
+}
+.search:focus-within{border-color:var(--amber);box-shadow:0 0 0 3px rgba(224,164,88,.25)}
+.search input{border:0;outline:0;background:transparent;width:130px;font-size:14px;color:var(--ink)}
+.search button{
+  border:0;background:var(--clay);color:#fff8ec;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;
+}
+.search button:hover{background:var(--clay-deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:11px;padding:11px 20px;font-size:15px;font-weight:700;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--clay);color:#fff8ec;box-shadow:0 6px 16px rgba(180,85,45,.28)}
+.btn-primary:hover{background:var(--clay-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--amber);background:#fff}
+.btn-sm{padding:7px 13px;font-size:13.5px;border-radius:9px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:42px;font-size:19px;color:var(--ink);align-items:center;justify-content:center;
+}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--cream)}
+.mobile-nav.open{display:block}
+.mobile-nav .wrap{padding:10px 0 16px;display:flex;flex-direction:column;gap:2px}
+.mobile-nav a{padding:10px 12px;border-radius:9px;font-weight:600;color:var(--ink-soft)}
+.mobile-nav a:hover{background:var(--cream-2);color:var(--clay-deep)}
+.search-hint{
+  font-size:13px;color:var(--clay-deep);background:#fff5e4;border:1px dashed var(--amber);
+  border-radius:9px;padding:8px 12px;margin-top:14px;display:none;
+}
+.search-hint.on{display:block}
+
+/* ---------- hero ---------- */
+.hero{padding:44px 0 56px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,164,88,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center;position:relative}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:.01em;margin:6px 0 16px}
+.hero h1 .hl{color:var(--clay);position:relative;white-space:nowrap}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:6px;height:10px;background:rgba(224,164,88,.42);z-index:-1;border-radius:4px;
+}
+.hero .tagline{font-size:17px;color:var(--ink-soft);max-width:52ch}
+.hero .intro{font-size:15px;color:var(--ink-soft);margin-top:18px;max-width:56ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.stat b{display:block;font-size:24px;color:var(--clay-deep);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-art{position:relative}
+.hero-fig{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 24px 50px -22px rgba(90,52,26,.42);background:#fff;
+}
+.hero-fig svg{width:100%;height:auto;aspect-ratio:16/12}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px 16px;box-shadow:0 14px 30px -16px rgba(90,52,26,.45);display:flex;gap:10px;align-items:center;
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--green);flex-shrink:0}
+.hero-badge p{font-size:12.5px;color:var(--ink-soft);line-height:1.4}
+.hero-badge b{display:block;font-size:14px;color:var(--ink)}
+
+/* ---------- generic cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px -22px rgba(90,52,26,.5);border-color:var(--amber)}
+.card p{color:var(--ink-soft);font-size:14.5px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.section-head .lead{margin-top:6px}
+
+/* focus / hot video */
+.focus-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.focus-main .thumb{position:relative}
+.focus-main .thumb svg{width:100%;height:auto;aspect-ratio:16/9}
+.focus-main .thumb .play{
+  position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent 40%,rgba(51,38,28,.42));
+}
+.play-btn{
+  width:62px;height:62px;border-radius:50%;background:rgba(255,248,236,.94);border:0;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:.2s;
+}
+.play-btn:hover{transform:scale(1.08)}
+.play-btn::after{content:"";border-left:18px solid var(--clay);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.focus-main .body{padding:20px 22px 22px}
+.focus-main h3{font-size:22px;margin:8px 0 10px}
+.mini-tags{display:flex;gap:7px;flex-wrap:wrap}
+.tag{
+  font-size:12px;background:var(--cream-2);color:var(--clay-deep);border-radius:999px;padding:2px 10px;font-weight:600;
+}
+.meta-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--ink-soft);margin-top:14px}
+.avatar{
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-size:13px;font-weight:800;color:#fff8ec;flex-shrink:0;
+}
+.avatar.lg{width:56px;height:56px;font-size:20px}
+.av-clay{background:linear-gradient(135deg,#c26334,#8a3a1a)}
+.av-green{background:linear-gradient(135deg,#8b9c68,#5c6b3f)}
+.av-amber{background:linear-gradient(135deg,#e6b56d,#b47a2c)}
+.av-ink{background:linear-gradient(135deg,#6b5747,#33261c)}
+.av-rose{background:linear-gradient(135deg,#cf7f6a,#a4472f)}
+
+.video-list{display:flex;flex-direction:column;gap:12px}
+.video-item{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 17px;transition:.2s;
+}
+.video-item:hover{border-color:var(--amber);background:#fffdf8}
+.video-item .t{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.video-item h4{font-size:16px;font-weight:800;line-height:1.45}
+.video-item .no{
+  font-size:12px;font-weight:800;color:var(--amber);background:var(--cream-2);border-radius:7px;
+  padding:2px 8px;flex-shrink:0;
+}
+.video-item p{font-size:13.5px;color:var(--ink-soft);margin-top:6px}
+.item-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:11px;font-size:12.5px;color:var(--ink-soft)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 10px;font-size:12.5px;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:5px;transition:.18s;font-weight:600;
+}
+.act:hover{border-color:var(--clay);color:var(--clay-deep)}
+.act.liked{background:#fdece2;border-color:var(--clay);color:var(--clay-deep)}
+.act.faved{background:#fbe9ef;border-color:#c9708a;color:#a4415d}
+
+/* ---------- feature band ---------- */
+.feature-band{
+  background:linear-gradient(135deg,#3a2b20,#5c3c26 60%,#7a4a28);color:#f6ead8;border-radius:22px;
+  padding:44px 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;
+  box-shadow:0 26px 50px -30px rgba(58,43,32,.8);
+}
+.feature-band h2{color:#fff6e6}
+.feature-band h2 .accent{color:var(--amber)}
+.feature-band p{color:#e6d3bb;font-size:15px}
+.band-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.band-list li{display:flex;gap:10px;font-size:14.5px;color:#f0dfc8}
+.band-list li::before{content:"◆";color:var(--amber);font-size:12px;margin-top:5px}
+.band-side{background:rgba(255,248,236,.08);border:1px solid rgba(224,164,88,.4);border-radius:16px;padding:22px}
+.band-side h3{color:#fff3e0;font-size:17px;margin-bottom:10px}
+.band-side .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(224,164,88,.28);font-size:14px}
+.band-side .row:last-child{border-bottom:0}
+.band-side .row span{color:#e6d3bb}
+
+/* ---------- keywords analysis ---------- */
+.kw-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:start}
+.kw-list{display:grid;gap:18px}
+.kw-list h3{font-size:19px;color:var(--clay-deep);display:flex;align-items:center;gap:9px}
+.kw-list h3 .num{
+  width:28px;height:28px;border-radius:9px;background:var(--clay);color:#fff8ec;font-size:14px;
+  display:grid;place-items:center;flex-shrink:0;
+}
+.kw-list p{color:var(--ink-soft);font-size:15px;margin-top:8px}
+.kw-fig{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.kw-fig svg{width:100%;height:auto;aspect-ratio:4/5}
+.kw-fig figcaption{font-size:13px;color:var(--ink-soft);padding:12px 16px;border-top:1px solid var(--line)}
+.kw-note{
+  margin-top:20px;background:#fff;border-left:4px solid var(--amber);border-radius:0 12px 12px 0;
+  padding:16px 20px;font-size:14px;color:var(--ink-soft);
+}
+
+/* ---------- topics / special ---------- */
+.topic-card{display:flex;flex-direction:column;gap:12px}
+.topic-card .cover{border-radius:11px;overflow:hidden;border:1px solid var(--line)}
+.topic-card .cover svg{width:100%;height:auto;aspect-ratio:16/9}
+.status{
+  font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;display:inline-block;
+  background:#eaf0dd;color:#4e5d33;align-self:flex-start;
+}
+.status.hot{background:#fde7dc;color:var(--clay-deep)}
+.status.new{background:#e7ecf7;color:#3d5480}
+.topic-lines{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.topic-lines li{font-size:13.5px;color:var(--ink-soft);padding-left:16px;position:relative}
+.topic-lines li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--amber)}
+
+/* ---------- authors ---------- */
+.author-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.author{text-align:left}
+.author .top{display:flex;gap:12px;align-items:center}
+.author h3{font-size:17px}
+.author .field{font-size:12.5px;color:var(--clay);font-weight:700}
+.author p{font-size:13.5px;color:var(--ink-soft);margin-top:10px}
+.author .nums{display:flex;gap:14px;margin-top:12px;font-size:12.5px;color:var(--ink-soft);flex-wrap:wrap}
+.author .nums b{color:var(--ink)}
+.link-btn{background:none;border:0;color:var(--clay);font-weight:700;font-size:13.5px;padding:0;margin-top:10px}
+.link-btn:hover{text-decoration:underline}
+
+/* ---------- reviews ---------- */
+.review-summary{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:24px;
+}
+.sum-box{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px;text-align:center}
+.sum-box b{font-size:22px;color:var(--clay-deep);display:block}
+.sum-box span{font-size:12.5px;color:var(--ink-soft)}
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.review{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px}
+.review .who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.review .who b{font-size:14.5px}
+.review .who span{font-size:12px;color:var(--ink-soft)}
+.review p{font-size:14px;color:var(--ink-soft)}
+.review .stars{color:var(--amber);font-size:13px;letter-spacing:2px;margin-top:8px}
+
+/* ---------- dynamic + faq ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line);display:grid;gap:20px}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--amber);border:2px solid var(--cream);box-shadow:0 0 0 2px var(--amber);
+}
+.timeline .date{font-size:12.5px;font-weight:800;color:var(--clay);letter-spacing:.06em}
+.timeline h3{font-size:16.5px;margin:3px 0 4px}
+.timeline p{font-size:13.8px;color:var(--ink-soft)}
+.faq-list{display:grid;gap:10px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+}
+details[open]{border-color:var(--amber)}
+summary{
+  cursor:pointer;list-style:none;padding:15px 18px;font-weight:700;font-size:15px;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--clay);font-size:20px;font-weight:700;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 16px;font-size:14px;color:var(--ink-soft)}
+
+/* ---------- partners / submit ---------- */
+.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  background:#fff;border:1px dashed var(--line);border-radius:12px;padding:18px 14px;text-align:center;
+  font-weight:700;font-size:14px;color:var(--ink-soft);transition:.2s;
+}
+.partner:hover{border-color:var(--amber);color:var(--clay-deep);background:#fffdf6}
+.submit-card{
+  display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;
+}
+.submit-card h2{margin-bottom:8px}
+.submit-card .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- footer ---------- */
+footer{background:#2c2119;color:#d9c8b4;padding:52px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff3e0;font-size:15px;margin-bottom:12px;letter-spacing:.05em}
+footer p{font-size:13.5px;color:#c4b09a;line-height:1.8}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{font-size:13.5px;color:#c4b09a}
+footer a:hover{color:var(--amber)}
+.foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.foot-brand .mark{width:40px;height:40px;border-radius:11px;background:var(--clay);display:grid;place-items:center;font-weight:900;color:#fff6e6}
+.foot-brand b{color:#fff3e0;font-size:17px;display:block}
+.foot-brand small{font-size:11.5px;letter-spacing:.16em;color:#b09a83}
+.foot-bottom{
+  border-top:1px solid rgba(224,164,88,.22);margin-top:36px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#a8917a;
+}
+
+/* ---------- toast / modal / backtop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:200;
+  background:#33261c;color:#fff6e6;padding:11px 20px;border-radius:11px;font-size:14px;
+  box-shadow:0 16px 32px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.28s;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(44,33,25,.55);z-index:150;display:none;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.on{display:flex}
+.modal{
+  background:var(--cream);border-radius:18px;max-width:520px;width:100%;padding:26px;
+  box-shadow:0 30px 60px rgba(0,0,0,.35);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:20px;margin-bottom:8px}
+.modal p{font-size:14px;color:var(--ink-soft);margin-bottom:14px}
+.modal .close{
+  position:absolute;right:14px;top:12px;border:0;background:transparent;font-size:22px;color:var(--ink-soft);
+}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;
+  font-family:inherit;background:#fff;margin-bottom:12px;outline:0;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber)}
+.backtop{
+  position:fixed;right:22px;bottom:24px;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--clay-deep);font-size:19px;
+  box-shadow:0 10px 22px -10px rgba(90,52,26,.5);display:none;place-items:center;
+}
+.backtop.on{display:grid}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+
+@media (max-width:1000px){
+  .hero-grid,.focus-grid,.kw-grid,.split,.feature-band,.submit-card{grid-template-columns:1fr}
+  .author-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .review-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  nav.main{display:none}
+  .nav-toggle{display:flex}
+  .search{display:none}
+  .grid-3,.grid-2,.author-row,.partner-row,.review-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .hero{padding-top:26px}
+  .hero-badge{position:static;margin-top:14px}
+  .section{padding:46px 0}
+  .feature-band{padding:28px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .review-summary{grid-template-columns:1fr 1fr}
+  :root{--header-h:100px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="roll">新增《武松金莲揉馒头》第六季 ·「老面起子」系列 12 集已上线；「年关蒸笼」社区挑战报名中，投稿截止 12 月 20 日。</span>
+      <a href="#updates">查看更新</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="武松金莲揉馒头官方网站首页">
+        <span class="mark">武金</span>
+        <span>
+          <b>武松金莲揉馒头</b>
+          <small>面点视频 · 官方平台</small>
+        </span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#about">品牌解析</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="header-tools">
+        <form class="search" id="searchForm" role="search" onsubmit="return false;">
+          <input id="searchInput" type="search" placeholder="搜视频 / 面点 / 作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </form>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#about">品牌解析</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">常见问题</a>
+        <a href="#submit">投稿入口</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">官方网站 · 民间面点影像</span>
+          <h1>武松金莲揉馒头<span class="hl">官方网站</span></h1>
+          <p class="tagline">一双手、一团面、一口老灶。我们把民间揉馒头的力道与火候，拍成可以反复观看的高清影像。</p>
+          <p class="intro">作为深耕传统面点垂直领域的原创视频品牌，武松金莲揉馒头致力于为面点师、家庭厨师与美食创作者搭建高品质内容生态。从老面起子到二次醒发，从柴火蒸笼到竹屉气孔，平台以专业拍摄与真实记录，留住手艺里的温度，也让更多人第一次揉出像样的馒头。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#videos">观看精品内容</a>
+            <a class="btn btn-ghost" href="#submit">创作者投稿</a>
+            <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>1280+</b><span>原创面点视频</span></div>
+            <div class="stat"><b>46 万</b><span>社区注册用户</span></div>
+            <div class="stat"><b>9.4 分</b><span>用户口碑评分</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <figure class="hero-fig">
+            <svg viewBox="0 0 800 600" role="img" aria-label="武松金莲揉馒头官网首屏主视觉：案板上双手揉制圆形面团，背景是冒着热气的竹蒸笼">
+              <defs>
+                <linearGradient id="heroBg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f7ead4"/>
+                  <stop offset="1" stop-color="#e8d3b2"/>
+                </linearGradient>
+                <linearGradient id="doughG" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fdf6e8"/>
+                  <stop offset="1" stop-color="#e6cfac"/>
+                </linearGradient>
+                <radialGradient id="steamG" cx="50%" cy="60%" r="60%">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="800" height="600" fill="url(#heroBg)"/>
+              <circle cx="650" cy="120" r="150" fill="#e0a458" opacity=".22"/>
+              <!-- back steamer -->
+              <g opacity=".9">
+                <rect x="470" y="300" width="230" height="34" rx="8" fill="#a9784a"/>
+                <rect x="460" y="330" width="250" height="120" rx="10" fill="#c08b55"/>
+                <rect x="460" y="330" width="250" height="16" fill="#a9784a"/>
+                <rect x="474" y="356" width="222" height="10" rx="5" fill="#dcb083" opacity=".7"/>
+                <rect x="474" y="382" width="222" height="10" rx="5" fill="#dcb083" opacity=".7"/>
+                <ellipse cx="585" cy="298" rx="118" ry="26" fill="#e7c79a"/>
+                <ellipse cx="585" cy="296" rx="96" ry="18" fill="#f4e0c1"/>
+                <!-- steam -->
+                <g fill="url(#steamG)">
+                  <ellipse cx="560" cy="240" rx="30" ry="52"/>
+                  <ellipse cx="600" cy="210" rx="24" ry="60"/>
+                  <ellipse cx="628" cy="248" rx="22" ry="46"/>
+                </g>
+              </g>
+              <!-- table -->
+              <rect x="0" y="440" width="800" height="160" fill="#caa277"/>
+              <rect x="0" y="440" width="800" height="18" fill="#b58c60"/>
+              <!-- dough mound -->
+              <g>
+                <ellipse cx="300" cy="430" rx="150" ry="44" fill="#c9a37a" opacity=".5"/>
+                <ellipse cx="300" cy="398" rx="140" ry="74" fill="url(#doughG)"/>
+                <ellipse cx="300" cy="380" rx="120" ry="52" fill="#fdf8ee"/>
+                <path d="M212 372c14-24 46-38 88-38s74 14 88 38" stroke="#e3cba9" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <path d="M232 398c10-18 36-28 68-28s58 10 68 28" stroke="#e8d3b2" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <!-- pleat marks -->
+                <g stroke="#eeddc0" stroke-width="4" stroke-linecap="round">
+                  <path d="M300 352v40"/>
+                  <path d="M262 358l10 36"/>
+                  <path d="M338 358l-10 36"/>
+                  <path d="M232 376l16 26"/>
+                  <path d="M368 376l-16 26"/>
+                </g>
+              </g>
+              <!-- hands -->
+              <g fill="#e8bd91">
+                <path d="M120 470c-20-14-34-40-30-66 3-18 16-24 28-18 8 4 10 14 10 26l4 34c18-8 42-12 62-8 14 3 18 14 12 24-6 11-24 20-44 22-16 1-30-4-42-14z" opacity=".95"/>
+                <path d="M480 466c22-12 38-38 34-64-3-18-16-24-28-18-8 4-10 14-10 26l-6 32c-18-8-40-10-60-6-14 3-18 14-12 24 6 11 24 20 44 22 16 1 28-4 38-16z" opacity=".95"/>
+              </g>
+              <g fill="#d9a97c" opacity=".65">
+                <ellipse cx="110" cy="452" rx="16" ry="8"/>
+                <ellipse cx="500" cy="448" rx="16" ry="8"/>
+              </g>
+              <!-- flour dust -->
+              <circle cx="380" cy="330" r="3" fill="#fff" opacity=".8"/>
+              <circle cx="246" cy="316" r="2.4" fill="#fff" opacity=".8"/>
+              <circle cx="330" cy="300" r="2" fill="#fff" opacity=".7"/>
+              <circle cx="402" cy="372" r="2.6" fill="#fff" opacity=".7"/>
+              <!-- caption plate -->
+              <g>
+                <rect x="40" y="48" width="250" height="66" rx="14" fill="#ffffff" opacity=".92"/>
+                <circle cx="72" cy="81" r="14" fill="#b4552d"/>
+                <path d="M67 81l6 6 10-12" stroke="#fff8ec" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="98" y="76" font-size="16" font-weight="700" fill="#33261c" font-family="sans-serif">老面六小时</text>
+                <text x="98" y="98" font-size="12.5" fill="#6b5747" font-family="sans-serif">高清正片 · 官方出品</text>
+              </g>
+            </svg>
+          </figure>
+          <div class="hero-badge">
+            <span class="dot"></span>
+            <p><b>本周更新 12 集</b>老面起子 · 二次醒发 · 柴火蒸制</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="section" id="videos">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">精品内容 · 焦点推荐</span>
+          <h2>热门视频：把馒头的每一步都拍清楚</h2>
+          <p class="lead">武松金莲揉馒头的视频内容以“能跟着做”为标准：配方、手劲、温度、时间全部拍进画面。以下为本周焦点与热门条目，均来自品牌原创团队与社区创作者。</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="#topics">查看全部专题</a>
+      </div>
+
+      <div class="search-hint" id="searchHint"></div>
+
+      <div class="focus-grid" style="margin-top:22px">
+        <article class="focus-main">
+          <div class="thumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="焦点视频封面：竹屉里蒸发完成的圆润白馒头，热气腾腾，背景是乡村灶台">
+              <defs>
+                <linearGradient id="focBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3f3125"/>
+                  <stop offset="1" stop-color="#7b5233"/>
+                </linearGradient>
+                <radialGradient id="focLight" cx="50%" cy="38%" r="52%">
+                  <stop offset="0" stop-color="#ffd9a1" stop-opacity=".85"/>
+                  <stop offset="1" stop-color="#ffd9a1" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#focBg)"/>
+              <circle cx="320" cy="150" r="180" fill="url(#focLight)"/>
+              <!-- steamer basket top view -->
+              <ellipse cx="320" cy="250" rx="210" ry="80" fill="#c08b55"/>
+              <ellipse cx="320" cy="238" rx="196" ry="70" fill="#dcae7c"/>
+              <ellipse cx="320" cy="230" rx="180" ry="60" fill="#efd3ab"/>
+              <!-- buns -->
+              <g>
+                <ellipse cx="230" cy="228" rx="46" ry="30" fill="#fdf6e8"/>
+                <path d="M200 224c8-16 21-24 34-24s26 8 34 24" stroke="#e8d3b2" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                <ellipse cx="320" cy="216" rx="48" ry="31" fill="#fffaf0"/>
+                <path d="M290 212c8-16 21-24 34-24s26 8 34 24" stroke="#e8d3b2" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                <ellipse cx="410" cy="228" rx="46" ry="30" fill="#fdf6e8"/>
+                <path d="M380 224c8-16 21-24 34-24s26 8 34 24" stroke="#e8d3b2" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              </g>
+              <!-- steam -->
+              <g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55" fill="none">
+                <path d="M270 170c-12-22 8-36 0-56"/>
+                <path d="M320 156c-14-24 10-40 0-62"/>
+                <path d="M372 170c-12-22 8-36 0-56"/>
+              </g>
+              <text x="28" y="330" fill="#fff3e0" font-size="14" font-family="sans-serif" opacity=".9">第 6 季 · 柴火蒸制全流程</text>
+            </svg>
+            <button class="play-btn" aria-label="播放焦点视频：老面起子六小时"></button>
+          </div>
+          <div class="body">
+            <div class="mini-tags">
+              <span class="tag">教程干货</span><span class="tag">老面</span><span class="tag">高清正片</span>
+            </div>
+            <h3>老面起子六小时：从一块酸面团到一屉白馒头</h3>
+            <p>武松金莲揉馒头的招牌长片。全程记录老面在室温与冷藏间的变化，配合温度计、称重与手感判断，讲清“酸味从哪来、碱要加多少、何时二次醒发”。片尾附失败案例对照，适合反复观看。</p>
+            <div class="meta-row">
+              <span class="avatar av-clay">武</span>
+              <span>武松金莲面点工坊 · 出品</span>
+              <span>· 46:12</span>
+              <span>· 128.6 万播放</span>
+              <span>· 3.2 万收藏</span>
+            </div>
+            <div class="meta-row" style="margin-top:14px">
+              <button class="act like-btn" data-count="32000" aria-pressed="false">♥ 点赞 <b>3.2万</b></button>
+              <button class="act fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="老面起子六小时：从一块酸面团到一屉白馒头">复制链接</button>
+              <button class="act" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list">
+          <article class="video-item">
+            <div class="t"><h4>揉面两百下的力道：手臂发力与面团回弹对照</h4><span class="no">01</span></div>
+            <p>把揉面拆成“推、折、压、转”四个动作，用慢镜对着面团特写，讲清为什么揉不够会塌、揉过头会硬。</p>
+            <div class="mini-tags"><span class="tag">实用技巧</span><span class="tag">慢镜拆解</span></div>
+            <div class="item-foot">
+              <span>作者：面团老周</span><span>32.4 万播放</span>
+              <button class="act like-btn" data-count="12400" aria-pressed="false">♥ <b>1.2万</b></button>
+              <button class="act fav-btn" aria-pressed="false">☆</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div class="t"><h4>竹蒸笼与不锈钢锅的差别：三组盲测告诉你气孔从哪来</h4><span class="no">02</span></div>
+            <p>同一个面团分别进竹屉与金属蒸锅，切片对比内部结构，附家庭厨房的替代方案。</p>
+            <div class="mini-tags"><span class="tag">深度测评</span><span class="tag">器具</span></div>
+            <div class="item-foot">
+              <span>作者：灶台研究所</span><span>21.8 万播放</span>
+              <button class="act like-btn" data-count="9800" aria-pressed="false">♥ <b>9800</b></button>
+              <button class="act fav-btn" aria-pressed="false">☆</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div class="t"><h4>冬日厨房的温度账：室温 12℃ 也能发好面</h4><span class="no">03</span></div>
+            <p>用泡沫箱、热水袋和温度记录讲家庭发酵的保温办法，镜头里全是真实厨房的烟火气。</p>
+            <div class="mini-tags"><span class="tag">日常记录</span><span class="tag">冬季</span></div>
+            <div class="item-foot">
+              <span>作者：金莲婶厨房</span><span>18.2 万播放</span>
+              <button class="act like-btn" data-count="7600" aria-pressed="false">♥ <b>7600</b></button>
+              <button class="act fav-btn" aria-pressed="false">☆</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div class="t"><h4>馒头切片煎到金黄：剩馒头的十二种早饭做法</h4><span class="no">04</span></div>
+            <p>一次拍完甜咸两类做法，含配比清单，适合上班族的十分钟早餐。</p>
+            <div class="mini-tags"><span class="tag">美食烹饪</span><span class="tag">快手早饭</span></div>
+            <div class="item-foot">
+              <span>作者：早灶小分队</span><span>27.5 万播放</span>
+              <button class="act like-btn" data-count="11200" aria-pressed="false">♥ <b>1.1万</b></button>
+              <button class="act fav-btn" aria-pressed="false">☆</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div class="t"><h4>山村的蒸笼匠人：一年做四百个竹屉的手艺记录</h4><span class="no">05</span></div>
+            <p>人物短片，跟拍篾匠从劈竹到编圈的全过程，也记录他家的第一锅馒头。</p>
+            <div class="mini-tags"><span class="tag">人物访谈</span><span class="tag">手艺</span></div>
+            <div class="item-foot">
+              <span>作者：慢镜头计划</span><span>15.9 万播放</span>
+              <button class="act like-btn" data-count="6400" aria-pressed="false">♥ <b>6400</b></button>
+              <button class="act fav-btn" aria-pressed="false">☆</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="section section-alt" id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">专题企划 · 持续更新</span>
+          <h2>正在进行的专题：把一门手艺拆成可学的路径</h2>
+          <p class="lead">专题由武松金莲揉馒头编辑团队策划，围绕关键词组织面点知识、家庭厨房与民间手艺三条线，所有内容均为原创与正版授权。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card topic-card">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="专题封面：老面发酵罐与温度计并排摆放，木桌上撒着面粉">
+              <rect width="480" height="270" fill="#f3e6cf"/>
+              <rect y="190" width="480" height="80" fill="#c9a97f"/>
+              <ellipse cx="150" cy="190" rx="70" ry="16" fill="#b78f61"/>
+              <path d="M100 190V96c0-18 22-30 50-30s50 12 50 30v94z" fill="#e8d3b2"/>
+              <path d="M100 120h100v12H100z" fill="#d5b98f"/>
+              <ellipse cx="150" cy="96" rx="50" ry="18" fill="#a8b486"/>
+              <circle cx="140" cy="94" r="5" fill="#8b9c68"/>
+              <circle cx="160" cy="90" r="4" fill="#8b9c68"/>
+              <circle cx="152" cy="102" r="3" fill="#8b9c68"/>
+              <rect x="290" y="70" width="20" height="120" rx="10" fill="#b4552d"/>
+              <rect x="284" y="60" width="32" height="18" rx="8" fill="#8a3a1a"/>
+              <circle cx="300" cy="150" r="9" fill="#f4e9d5"/>
+              <path d="M300 150V110" stroke="#f4e9d5" stroke-width="3"/>
+              <g stroke="#e0cba9" stroke-width="2" opacity=".8">
+                <path d="M360 200l30-24"/>
+                <path d="M400 190l24-20"/>
+              </g>
+            </svg>
+          </div>
+          <span class="status hot">更新中 · 已更 12 集</span>
+          <h3>老面起子实验室</h3>
+          <p>系统梳理天然酵种在家庭厨房的可用方案，从养种、续种到控酸，全部有对照实验。</p>
+          <ul class="topic-lines">
+            <li>养种第 1–7 天：气味与体积变化全记录</li>
+            <li>酸度补救：碱量换算与试蒸小样</li>
+            <li>冷藏续种：一次养好，两周可用</li>
+          </ul>
+        </article>
+        <article class="card topic-card">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="专题封面：乡村灶台上的大铁锅与堆叠竹蒸笼，窗棂透进晨光">
+              <rect width="480" height="270" fill="#e7d7bd"/>
+              <rect x="0" y="200" width="480" height="70" fill="#8b6a48"/>
+              <rect x="40" y="60" width="120" height="90" fill="#f6ead6" stroke="#c3a273" stroke-width="6"/>
+              <path d="M100 60v90M40 105h120" stroke="#c3a273" stroke-width="6"/>
+              <ellipse cx="300" cy="196" rx="120" ry="26" fill="#5c4632"/>
+              <ellipse cx="300" cy="190" rx="108" ry="20" fill="#3f3125"/>
+              <g>
+                <ellipse cx="300" cy="176" rx="96" ry="20" fill="#c08b55"/>
+                <rect x="204" y="150" width="192" height="28" rx="6" fill="#c08b55"/>
+                <ellipse cx="300" cy="150" rx="96" ry="20" fill="#dcae7c"/>
+                <rect x="212" y="124" width="176" height="26" rx="6" fill="#c08b55"/>
+                <ellipse cx="300" cy="124" rx="88" ry="18" fill="#dcae7c"/>
+                <path d="M270 108c-10-18 8-30 0-48M310 108c-10-18 8-30 0-48" stroke="#fff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/>
+              </g>
+              <path d="M40 240h400" stroke="#c9a97f" stroke-width="4"/>
+            </svg>
+          </div>
+          <span class="status new">新上线 · 已更 5 集</span>
+          <h3>年关蒸笼挑战</h3>
+          <p>社区共创企划，邀请家庭厨师拍下自家过年蒸馒头的一锅，报名即可加入作品合辑。</p>
+          <ul class="topic-lines">
+            <li>投稿要求：原创视频、时长 1–8 分钟</li>
+            <li>评选维度：手法、火候、画面记录完整度</li>
+            <li>合辑发布：12 月下旬官方发布</li>
+          </ul>
+        </article>
+        <article class="card topic-card">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="专题封面：面点师的手部特写正在捏出馒头褶，案板上有面粉与刮板">
+              <rect width="480" height="270" fill="#f6e8d2"/>
+              <rect y="196" width="480" height="74" fill="#cba67a"/>
+              <ellipse cx="240" cy="196" rx="130" ry="22" fill="#b78f61" opacity=".6"/>
+              <ellipse cx="240" cy="168" rx="96" ry="46" fill="#fdf6e8"/>
+              <path d="M164 156c12-24 40-38 76-38s64 14 76 38" stroke="#e3cba9" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <g stroke="#eeddc0" stroke-width="4" stroke-linecap="round">
+                <path d="M240 138v40"/><path d="M208 144l10 34"/><path d="M272 144l-10 34"/>
+              </g>
+              <path d="M120 200c-16-12-26-34-22-54 3-14 14-18 22-13 6 3 8 11 8 20l2 24z" fill="#e8bd91"/>
+              <path d="M360 200c16-12 26-34 22-54-3-14-14-18-22-13-6 3-8 11-8 20l-2 24z" fill="#e8bd91"/>
+              <rect x="356" y="214" width="62" height="12" rx="6" fill="#8a3a1a" transform="rotate(-12 356 214)"/>
+              <circle cx="120" cy="120" r="3" fill="#fff" opacity=".9"/>
+              <circle cx="330" cy="104" r="2.4" fill="#fff" opacity=".9"/>
+            </svg>
+          </div>
+          <span class="status">长期专题 · 已更 30 集</span>
+          <h3>一双手的褶子</h3>
+          <p>人物访谈向专题，拜访各地面点师，记录他们揉面几十年留下的手法与故事。</p>
+          <ul class="topic-lines">
+            <li>北方呛面馒头：干粉比例与反复压面</li>
+            <li>南方酒酿馒头：甜香与发酵节奏</li>
+            <li>老面点师的收徒与传承现场</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / KEYWORD ANALYSIS -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">品牌解析 · 深度</span>
+          <h2>关于武松金莲揉馒头：一个面点视频品牌是怎么长出来的</h2>
+          <p class="lead">这一段是品牌自我说明，也是很多新用户第一次认识武松金莲揉馒头的地方。下面从关键词拆解、内容方法和社区生态三个角度讲清楚。</p>
+        </div>
+      </div>
+      <div class="kw-grid">
+        <div class="kw-list">
+          <div>
+            <h3><span class="num">1</span>拆开这三个名字：武松、金莲、揉馒头</h3>
+            <p>“武松金莲揉馒头”并不是戏剧桥段的复刻，而是品牌创立时三位创始人各自的外号拼接：爱打拳的“武松”负责器材与火候实验，来自面点世家的“金莲”负责配方与手法，最年轻的那位被叫作“揉馒头”。三个人凑在一起，才有了现在这个有点古怪、但特别好记的名字。它提醒我们：这既是一门手艺，也是一群具体的人在厨房里长期摸索的结果。</p>
+            <p>在武松金莲揉馒头的早期视频里，你能看到大量失败素材：发不起来的面、塌成饼的馒头、被碱烧黄的表皮。这些片子没有剪掉，反而成为品牌最有辨识度的部分。作为深耕面点垂直领域的原创视频平台，我们坚持把“过程”而不是“结果”放在第一位，这也是企业口碑能持续积累的原因。</p>
+          </div>
+          <div>
+            <h3><span class="num">2</span>揉馒头为什么值得被拍成视频</h3>
+            <p>揉馒头看着简单，实际包含大量难以用文字传递的判断：面团的软硬靠手背感受，发酵到位与否靠指压回弹，蒸制火候靠蒸汽声音。我们把这些判断点做成可对照的镜头语言——同一块面在揉前、揉中、揉后的特写，同一批面团在不同温度下的膨胀曲线，甚至用颜色标记不同碱量的试蒸小样。武松金莲揉馒头的内容团队因此形成一套“可复现”的拍摄规范。</p>
+            <p>这也是平台强调“高清、专业、正版”的由来：面点教学如果画质不清、光线不准，学习者就无法分辨细微差异。我们为每一条教程视频保留原始素材与配方表，确保用户反复观看时仍能对上细节。</p>
+          </div>
+          <div>
+            <h3><span class="num">3</span>从教程到社区：内容生态的搭法</h3>
+            <p>武松金莲揉馒头并不满足于做教程仓库。我们把创作者分成三类：一类是家庭厨房的记录者，一类是职业面点师，一类是手艺与人物的影像作者。三类内容互相补位——家庭向提供真实场景，职业向给出标准工艺，人物向保留行业记忆。社区里的挑战、投票、报名与合辑，把这三类内容串成持续发生的活动。</p>
+            <p>品牌故事之外，我们更在意“陪伴感”：很多用户是从第一锅失败的面开始关注我们的，几年过去，他们的孩子已经能帮忙揉面。企业动态里那些看似琐碎的更新，其实都是这种陪伴的坐标。</p>
+          </div>
+          <div>
+            <h3><span class="num">4</span>为什么坚持“官方发布”与原创</h3>
+            <p>面点教学视频极易被搬运和二次剪辑，配方在传播中失真，会让初学者反复失败。武松金莲揉馒头因此对全部原创内容做正版登记，教程中的关键配比以官方发布的形式统一口径。平台设有专门的质检流程：配方先由内部厨房复现三次，再由外部创作者盲测，通过后才进入拍摄环节。</p>
+            <p>我们相信，值得信赖的内容生态不是靠数量堆出来的，而是靠每一条视频都经得起追问。这也是“武松金莲揉馒头”这个名字背后，最朴素的企业责任感。</p>
+          </div>
+        </div>
+        <figure class="kw-fig">
+          <svg viewBox="0 0 400 500" role="img" aria-label="品牌解析配图：揉面步骤对照图，展示面团醒发前、醒发中与蒸制后的三种状态">
+            <rect width="400" height="500" fill="#f7ead4"/>
+            <text x="32" y="48" font-size="18" font-weight="700" fill="#33261c" font-family="sans-serif">三种状态</text>
+            <text x="32" y="72" font-size="12" fill="#6b5747" font-family="sans-serif">武松金莲揉馒头 · 官方对照图</text>
+            <!-- row 1 -->
+            <rect x="32" y="96" width="336" height="112" rx="14" fill="#ffffff" stroke="#e4d5bd"/>
+            <ellipse cx="96" cy="152" rx="36" ry="20" fill="#e8d3b2"/>
+            <ellipse cx="96" cy="148" rx="30" ry="15" fill="#fdf6e8"/>
+            <text x="156" y="142" font-size="15" font-weight="700" fill="#33261c" font-family="sans-serif">醒发前</text>
+            <text x="156" y="166" font-size="12.5" fill="#6b5747" font-family="sans-serif">体积小、表面紧、指压回弹快</text>
+            <!-- row 2 -->
+            <rect x="32" y="222" width="336" height="112" rx="14" fill="#ffffff" stroke="#e4d5bd"/>
+            <ellipse cx="96" cy="278" rx="42" ry="24" fill="#e8d3b2"/>
+            <ellipse cx="96" cy="272" rx="36" ry="19" fill="#fdf6e8"/>
+            <path d="M70 262c8-12 20-18 26-18s18 6 26 18" stroke="#e8d3b2" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <text x="156" y="268" font-size="15" font-weight="700" fill="#33261c" font-family="sans-serif">醒发中</text>
+            <text x="156" y="292" font-size="12.5" fill="#6b5747" font-family="sans-serif">体积涨至 1.8 倍、指压缓慢回弹</text>
+            <!-- row 3 -->
+            <rect x="32" y="348" width="336" height="112" rx="14" fill="#ffffff" stroke="#e4d5bd"/>
+            <ellipse cx="96" cy="404" rx="46" ry="26" fill="#dcae7c"/>
+            <ellipse cx="96" cy="396" rx="40" ry="21" fill="#fffaf0"/>
+            <path d="M74 390c8-14 18-20 22-20s14 6 22 20" stroke="#eeddc0" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M80 370c-6-12 4-20 0-30M112 370c-6-12 4-20 0-30" stroke="#c9a97f" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round"/>
+            <text x="156" y="394" font-size="15" font-weight="700" fill="#33261c" font-family="sans-serif">蒸制后</text>
+            <text x="156" y="418" font-size="12.5" fill="#6b5747" font-family="sans-serif">表皮光洁、内部蜂窝均匀</text>
+          </svg>
+          <figcaption>官方对照图：同一配方在三个关键阶段的形态差异，供社区创作者拍摄时校准。</figcaption>
+        </figure>
+      </div>
+      <div class="kw-note">
+        <b>内容方法小结：</b>武松金莲揉馒头的每条视频都保留配方卡、时间轴与失败对照三项信息。我们相信“能复现”比“好看”更重要，这也是品牌在面点垂直领域获得用户首选口碑的原因。
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE BAND -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="feature-band">
+        <div>
+          <span class="eyebrow" style="color:var(--amber)">企业使命</span>
+          <h2>让一门家常手艺，被<span class="accent">认真记录</span></h2>
+          <p>武松金莲揉馒头以企业级影像标准拍摄面点内容，同时把镜头留给普通厨房。我们做三件事：把配方讲准、把手艺拍清、把人留下来。</p>
+          <ul class="band-list">
+            <li>原创与正版：全部教程签注来源，关键配比官方发布</li>
+            <li>持续运营：每季稳定更新，专题不断更、社区不断档</li>
+            <li>用户至上：配方经内部复现与外部盲测双重检验</li>
+          </ul>
+        </div>
+        <div class="band-side">
+          <h3>本季内容进度</h3>
+          <div class="row"><span>老面起子实验室</span><b>12 / 16 集</b></div>
+          <div class="row"><span>年关蒸笼挑战</span><b>投稿 328 条</b></div>
+          <div class="row"><span>一双手的褶子</span><b>30 / 40 集</b></div>
+          <div class="row"><span>社区共创合辑</span><b>12 月下旬</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORS -->
+  <section class="section section-alt" id="authors">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">创作者矩阵 · 官方认证</span>
+          <h2>把面团揉明白的人，都在这里</h2>
+          <p class="lead">武松金莲揉馒头的创作者来自家庭厨房、职业面点间与纪实影像团队，平台为其提供拍摄支持与内容分发。</p>
+        </div>
+      </div>
+      <div class="author-row">
+        <article class="card author">
+          <div class="top">
+            <span class="avatar lg av-clay">武</span>
+            <div>
+              <h3>武松面点工坊</h3>
+              <span class="field">老面 · 火候实验</span>
+            </div>
+          </div>
+          <p>品牌主创之一，负责器材与温度实验。十年间试过上百种面粉，最擅长把玄学的手感拆成可量化的步骤，视频里常出现温度计与称重秤。</p>
+          <div class="nums"><span>作品 <b>286</b></span><span>粉丝 <b>18.4万</b></span></div>
+          <button class="link-btn" data-author="武松面点工坊">查看作者档案 →</button>
+        </article>
+        <article class="card author">
+          <div class="top">
+            <span class="avatar lg av-rose">金</span>
+            <div>
+              <h3>金莲婶厨房</h3>
+              <span class="field">家常面点 · 冬季发酵</span>
+            </div>
+          </div>
+          <p>来自面点世家，主拍家庭厨房场景。她的视频里常有邻里串门、孩子围观，画面不精致却真实温暖，是社区里被模仿最多的一类记录方式。</p>
+          <div class="nums"><span>作品 <b>198</b></span><span>粉丝 <b>12.7万</b></span></div>
+          <button class="link-btn" data-author="金莲婶厨房">查看作者档案 →</button>
+        </article>
+        <article class="card author">
+          <div class="top">
+            <span class="avatar lg av-green">周</span>
+            <div>
+              <h3>面团老周</h3>
+              <span class="field">揉面手法 · 慢镜拆解</span>
+            </div>
+          </div>
+          <p>职业面点师出身，擅长把揉面动作分解成可练习的要领。他的《揉面两百下》系列被很多初学者当作入门第一课，评论区常见学员交作业。</p>
+          <div class="nums"><span>作品 <b>154</b></span><span>粉丝 <b>9.8万</b></span></div>
+          <button class="link-btn" data-author="面团老周">查看作者档案 →</button>
+        </article>
+        <article class="card author">
+          <div class="top">
+            <span class="avatar lg av-ink">慢</span>
+            <div>
+              <h3>慢镜头计划</h3>
+              <span class="field">人物访谈 · 手艺记录</span>
+            </div>
+          </div>
+          <p>纪实影像小队，长期跟拍蒸笼匠人、磨面作坊与乡村灶台。他们相信手艺的价值藏在重复动作里，镜头因此很少剪辑，留给观众自己体会。</p>
+          <div class="nums"><span>作品 <b>76</b></span><span>粉丝 <b>7.2万</b></span></div>
+          <button class="link-btn" data-author="慢镜头计划">查看作者档案 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">用户口碑 · 社区真实反馈</span>
+          <h2>他们真的照着做了，然后留下了这些话</h2>
+          <p class="lead">以下评价来自武松金莲揉馒头社区的真实用户，内容按维度归类，未做统一模板修饰。</p>
+        </div>
+      </div>
+      <div class="review-summary">
+        <div class="sum-box"><b>9.4</b><span>综合口碑评分</span></div>
+        <div class="sum-box"><b>92%</b><span>配方复现成功率</span></div>
+        <div class="sum-box"><b>4.6万</b><span>累计作业投稿</span></div>
+        <div class="sum-box"><b>86%</b><span>用户持续回访</span></div>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="who"><span class="avatar av-amber">阿</span><div><b>阿棠爱发面</b><br><span>家庭用户 · 入门 3 个月</span></div></div>
+          <p>第一次按《老面起子六小时》做，面酸得厉害，以为要失败。看了片尾的补救段才明白碱量要按面团大小算，第二次就成功了。这种把失败也放出来的做法很少见。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar av-green">老</span><div><b>老梁面点间</b><br><span>职业面点师 · 从业 15 年</span></div></div>
+          <p>同行看同行，最服的是画质和配方表。竹屉与金属锅那期盲测我转给店里学徒看了三遍，气孔结构的对比拍得很专业，比口头讲有效得多。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar av-clay">冬</span><div><b>冬天的暖气房</b><br><span>北方用户</span></div></div>
+          <p>我家室温 24 度，按视频里的时间发就发过了。后来在评论区问了，作者回复说按指压回弹判断，不要看表。这个提醒比任何时长表都实用。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar av-ink">南</span><div><b>南方小雨</b><br><span>新手 · 刚买蒸笼</span></div></div>
+          <p>专题页面整理得很清楚，从养种到蒸制一路能顺着看下来。唯一希望多讲讲潮湿天气怎么控水，我在南方总是面团偏软。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar av-rose">小</span><div><b>小满的厨房</b><br><span>社区活跃创作者</span></div></div>
+          <p>投稿入口的审核反馈很快，编辑会具体说哪一段光线不足、哪一步没有交代清楚，不是一句“不通过”。这种反馈对创作者成长帮助很大。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar av-amber">麦</span><div><b>麦子与灶</b><br><span>面点爱好者</span></div></div>
+          <p>看人物专题才知道蒸笼是手工编的，后来专门去买了一个竹屉。视频里那位匠人说的“蒸笼也有脾气”，我蒸了两次就懂了。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPDATES + FAQ -->
+  <section class="section section-alt" id="updates">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">企业动态 · 官方发布</span>
+          <h2>最近在发生什么</h2>
+          <ul class="timeline" style="margin-top:22px">
+            <li>
+              <span class="date">2026 / 11 / 28</span>
+              <h3>第六季「老面起子」上线 12 集</h3>
+              <p>武松金莲揉馒头官方发布本季前 12 集，新增碱量换算工具页，配套配方卡可下载。</p>
+            </li>
+            <li>
+              <span class="date">2026 / 11 / 20</span>
+              <h3>年关蒸笼挑战开启报名</h3>
+              <p>社区共创企划启动，投稿截止 12 月 20 日，评选维度与投稿要求在专题页公开。</p>
+            </li>
+            <li>
+              <span class="date">2026 / 11 / 08</span>
+              <h3>创作者扶持计划第二期</h3>
+              <p>面向家庭厨房记录者开放申请，提供拍摄设备借用与剪辑指导，本期名额 40 位。</p>
+            </li>
+            <li>
+              <span class="date">2026 / 10 / 26</span>
+              <h3>人物专题「一双手的褶子」更新至 30 集</h3>
+              <p>新增南方酒酿馒头与老面点师收徒现场两集，均含完整访谈文字稿。</p>
+            </li>
+          </ul>
+        </div>
+        <div id="faq">
+          <span class="eyebrow">常见问题 · 帮助中心</span>
+          <h2>新手常问的几件事</h2>
+          <div class="faq-list" style="margin-top:22px">
+            <details open>
+              <summary>武松金莲揉馒头的视频可以商用吗？</summary>
+              <p>平台教程视频仅授权个人学习使用。企业或门店如需用于培训，请通过投稿页的联系方式申请授权，我们会提供带来源标识的正版素材包。</p>
+            </details>
+            <details>
+              <summary>没有老面，能不能用干酵母替代？</summary>
+              <p>可以。专题「老面起子实验室」中有专门的替代方案一集，给出干酵母与老面在用量、时间和风味上的对照，按视频里的换算表操作即可。</p>
+            </details>
+            <details>
+              <summary>为什么同一配方在不同季节效果差很多？</summary>
+              <p>发酵受室温影响很大。我们建议以指压回弹和体积倍数判断，而不是固定时长。视频中的时间表均标注了对应室温，请先确认环境再套用。</p>
+            </details>
+            <details>
+              <summary>如何向平台投稿自己的面点视频？</summary>
+              <p>点击页面中的「创作者投稿」入口填写基本信息与作品链接，编辑会在 3 个工作日内给出具体反馈。原创、无搬运是基本要求。</p>
+            </details>
+            <details>
+              <summary>社区挑战的评选标准是什么？</summary>
+              <p>主要看三点：手法是否交代清楚、火候控制是否有说明、画面能否让观众复现。设备与画质不是决定因素，真实记录更受青睐。</p>
+            </details>
+            <details>
+              <summary>视频里的配方卡在哪里下载？</summary>
+              <p>每条教程视频页面下方均附配方卡，登录社区账号后可下载高清版本。配方卡会标注版本号，方便对照更新记录。</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMIT + PARTNERS -->
+  <section class="section" id="submit">
+    <div class="wrap">
+      <div class="submit-card">
+        <div>
+          <span class="eyebrow">共创 · 投稿与报名</span>
+          <h2>把你的那一锅馒头，放进官方合辑</h2>
+          <p class="lead" style="margin-top:10px">武松金莲揉馒头长期开放社区投稿。无论是第一次成功的白馒头，还是家里传了三代的老面方子，都欢迎上传。原创内容经编辑反馈后有机会进入专题与合辑，并获得平台推广资源。</p>
+          <div class="btns" style="margin-top:20px">
+            <button class="btn btn-primary" data-modal="submit">立即投稿</button>
+            <button class="btn btn-ghost" data-modal="contact">联系我们</button>
+            <button class="btn btn-ghost" data-share>分享本页</button>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:16px;margin-bottom:12px">合作品牌与伙伴</h3>
+          <div class="partner-row" style="grid-template-columns:1fr 1fr">
+            <div class="partner">麦源面粉</div>
+            <div class="partner">竹青蒸笼</div>
+            <div class="partner">灶间影像</div>
+            <div class="partner">城乡市集</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="mark">武金</span>
+          <span><b>武松金莲揉馒头</b><small>面点视频 · 官方平台</small></span>
+        </div>
+        <p>武松金莲揉馒头官方网站，专注传统面点与民间美食的原创视频内容。我们以高清、专业、正版的影像记录手艺，以社区与专题持续运营内容生态，陪伴每一位愿意走进厨房的人。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#about">品牌解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#submit">投稿与报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#submit">合作联系</a></li>
+          <li><a href="#submit">正版授权</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 武松金莲揉馒头官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 000000 号 · 内容均为原创与正版授权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">填写作品信息，编辑会在 3 个工作日内给出具体反馈。</p>
+    <div id="modalBody">
+      <input type="text" placeholder="你的昵称 / 创作者名" aria-label="昵称">
+      <input type="text" placeholder="作品标题与一句话说明" aria-label="作品标题">
+      <textarea rows="3" placeholder="作品链接或补充说明（原创、时长、拍摄环境）" aria-label="作品说明"></textarea>
+      <button class="btn btn-primary" style="width:100%" id="modalSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2100);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  navToggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* search feedback */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var titles = Array.prototype.map.call(document.querySelectorAll('h3,h4'), function(el){ return el.textContent.trim(); });
+  function runSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      hint.classList.remove('on');
+      hint.textContent = '';
+      return;
+    }
+    var hits = titles.filter(function(t){ return t.indexOf(q) !== -1; });
+    hint.classList.add('on');
+    if(hits.length){
+      var show = hits.slice(0, 3).join('；');
+      hint.innerHTML = '在站内找到 ' + hits.length + ' 条与「' + q.replace(/[<>&]/g,'') + '」相关的内容：' + show.replace(/[<>&]/g,'') + '。点击「精品内容」区块继续浏览。';
+    }else{
+      hint.textContent = '暂未找到与「' + q + '」直接匹配的条目，可尝试“老面”“馒头”“蒸笼”“发酵”等关键词。';
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim().length === 0){ hint.classList.remove('on'); }
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var num = on ? base + 1 : base;
+      var label = num >= 10000 ? (num/10000).toFixed(1).replace('.0','') + '万' : String(num);
+      var b = btn.querySelector('b');
+      if(b){ b.textContent = label; }
+      toast(on ? '已点赞，感谢支持创作者' : '已取消点赞');
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || document.title;
+      copyText(title + ' | ' + document.title).then(function(){
+        toast('标题与链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动选择文本');
+      });
+    });
+  });
+
+  /* share */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('可分享至微信、微博、QQ：复制浏览器地址即可发送给好友');
+    });
+  });
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalBody = document.getElementById('modalBody');
+  var modalSend = document.getElementById('modalSend');
+  var defaultBody = modalBody.innerHTML;
+  function openModal(kind){
+    if(kind === 'contact'){
+      modalTitle.textContent = '联系我们';
+      modalDesc.textContent = '商务合作、正版授权与内容反馈，均可通过以下方式联系武松金莲揉馒头官方团队。';
+      modalBody.innerHTML = '<p style="font-size:14px;color:#6b5747;line-height:2">官方邮箱：hello@example.com<br>合作时间：工作日 10:00–18:00<br>通讯地址：面点内容中心 · 编辑部</p>';
+    }else if(kind === 'author'){
+      modalTitle.textContent = kind;
+    }else{
+      modalTitle.textContent = '投稿入口';
+      modalDesc.textContent = '填写作品信息，编辑会在 3 个工作日内给出具体反馈。';
+      modalBody.innerHTML = defaultBody;
+      bindSend();
+    }
+    mask.classList.add('on');
+  }
+  function closeModal(){
+    mask.classList.remove('on');
+    modalBody.innerHTML = defaultBody;
+    bindSend();
+  }
+  function bindSend(){
+    var btn = document.getElementById('modalSend');
+    if(!btn){ return; }
+    btn.addEventListener('click', function(){
+      toast('投稿已提交，编辑将尽快联系你');
+      closeModal();
+    });
+  }
+  bindSend();
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-modal')); });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('on')){ closeModal(); } });
+
+  /* author modal */
+  var authorInfo = {
+    '武松面点工坊': '武松面点工坊，品牌主创之一，负责器材与火候实验。十年间试过上百种面粉，把玄学的手感拆成可量化的步骤。代表作《老面起子六小时》《竹蒸笼与不锈钢锅盲测》。',
+    '金莲婶厨房': '金莲婶厨房，来自面点世家，主拍家庭厨房场景。视频里常有邻里串门与孩子围观，是社区被模仿最多的记录方式。代表作《冬日厨房的温度账》。',
+    '面团老周': '面团老周，职业面点师，擅长把揉面动作分解成可练习的要领。《揉面两百下》系列被很多初学者当作入门第一课。',
+    '慢镜头计划': '慢镜头计划，纪实影像小队，长期跟拍蒸笼匠人、磨面作坊与乡村灶台。代表作《山村的蒸笼匠人》。'
+  };
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      modalTitle.textContent = name;
+      modalDesc.textContent = '创作者档案 · 官方认证';
+      modalBody.innerHTML = '<p style="font-size:14px;color:#6b5747;line-height:2">' + (authorInfo[name] || '该创作者的完整档案正在整理中。') + '</p>';
+      mask.classList.add('on');
+    });
+  });
+
+  /* back to top */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backtop.classList.add('on'); }else{ backtop.classList.remove('on'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                </html>
